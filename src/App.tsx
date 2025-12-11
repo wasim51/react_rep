@@ -54,7 +54,7 @@ function App() {
       {/* <PersonList names={namelist}/> */}
       {/* <Person name={personName}/> */}
       {/* <LoggedIn/> */}
-      {/* <User /> */}
+      <User />
       <UserContextProvider>
         <User/>
       </UserContextProvider>
